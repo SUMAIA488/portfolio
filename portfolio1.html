@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sumaia Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #ffffff;
+    }
+
+    .container {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(14px);
+      width: 90%;
+      max-width: 700px;
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    /* LOGO */
+    .logo {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 15px;
+    }
+
+    .logo svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 10px 10px rgba(0,0,0,0.5));
+    }
+
+    h1 {
+      margin: 10px 0 5px;
+      font-size: 34px;
+    }
+
+    .tagline {
+      color: #38bdf8;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #e5e7eb;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .contact {
+      margin-top: 25px;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 28px;
+      background: linear-gradient(135deg, #00e5ff, #7c4dff);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+    }
+
+    .social {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- UNIQUE LOGO -->
+    <div class="logo">
+      <svg viewBox="0 0 100 100">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#00e5ff"/>
+            <stop offset="100%" stop-color="#7c4dff"/>
+          </linearGradient>
+        </defs>
+
+        <path d="M20,30 C20,10 80,10 80,30 C80,50 20,50 20,70 C20,90 80,90 80,70"
+              fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <h1>Sumaia</h1>
+    <div class="tagline">Web Developer | HTML & CSS Expert</div>
+
+    <p>
+      I create modern, eye-catching and fully responsive websites using HTML and CSS that help businesses grow online. I focus on clean design, smooth user experience, and turning your ideas into a powerful digital presence that attracts clients.
+    </p>
+
+    <div class="contact">
+      <h3>Contact Me</h3>
+
+      <p>Email: biyasumaia6@gmail.com</p>
+      <p>Phone: 03257672652</p>
+
+      <!-- Hire Me Buttons -->
+      <a class="btn" href="mailto:biyasumaia6@gmail.com">Hire Me (Email)</a>
+      <a class="btn" href="https://wa.me/923257672652" target="_blank">Hire Me (WhatsApp)</a>
+    </div>
+
+    <div class="social">
+      © 2026 Sumaia | Built with passion ✨
+    </div>
+
+  </div>
+
+</body>
+</html>
